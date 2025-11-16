@@ -1,0 +1,27 @@
+Phishing Email Analysis Report
+
+ Suspicious Links/Attachments:
+- Link labeled "Verify Account" actually points to http://login-security-update.com/microsoft
+- Attachment: AccountUpdate.zip (unusual and potentially harmful)
+
+ Urgent/Threatening Language:
+- Subject: "Immediate Action Required – Account Suspension Pending"
+- Body warns account will be locked within 24 hours
+
+ Mismatched URLs:
+- Visible link says "Microsoft" but real link is not from microsoft.com
+
+ Spelling/Grammar Errors:
+- Example: "Your account will be suspend if not verify"
+- Poor grammar and awkward phrasing
+
+ Summary of Phishing Traits:
+- Spoofed sender domain
+- Suspicious link and attachment
+- Urgent and threatening language
+- Mismatched URL
+- Spelling and grammar mistakes
+- Generic greeting ("Dear Customer")
+
+Conclusion:
+This email shows multiple phishing indicators and is highly likely to be a phishing attempt.
